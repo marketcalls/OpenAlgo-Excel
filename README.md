@@ -1214,3 +1214,9 @@ For issues, feature requests, or contributions, open an issue or pull request on
 ## Disclaimer
 
 This add-in is provided as is. Trading in financial markets carries risk. Test every strategy in analyzer mode with `oa_analyzertoggle(TRUE)` before arming live trading. You are responsible for orders placed through this add-in.
+
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
